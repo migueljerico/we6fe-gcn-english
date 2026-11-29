@@ -25,13 +25,14 @@
 
 1. [Descripción](#-descripción)
 2. [Características](#-características)
-3. [Capturas](#-capturas)
-4. [Cómo aplicar el parche](#-cómo-aplicar-el-parche)
-5. [Verificación](#-verificación)
-6. [Limitaciones conocidas](#-limitaciones-conocidas)
-7. [Créditos](#-créditos)
-8. [Asistencia de IA](#-asistencia-de-ia)
-9. [Changelog y licencia](#-changelog-y-licencia)
+3. [Cómo se hizo](#-cómo-se-hizo)
+4. [Capturas](#-capturas)
+5. [Cómo aplicar el parche](#-cómo-aplicar-el-parche)
+6. [Verificación](#-verificación)
+7. [Limitaciones conocidas](#-limitaciones-conocidas)
+8. [Créditos](#-créditos)
+9. [Asistencia de IA](#-asistencia-de-ia)
+10. [Changelog y licencia](#-changelog-y-licencia)
 
 ---
 

@@ -1,0 +1,150 @@
+# ⚽ Winning Eleven 6 Final Evolution — English Translation
+
+![GameCube](https://img.shields.io/badge/GameCube-GW6JEM-6E4CFF?style=for-the-badge&logo=nintendo&logoColor=white)
+![Idioma](https://img.shields.io/badge/Idioma-Ingl%C3%A9s-1F6FEB?style=for-the-badge&logo=googletranslate&logoColor=white)
+![Versión](https://img.shields.io/badge/Versi%C3%B3n-1.0-blue?style=for-the-badge&logo=git&logoColor=white)
+![Formato](https://img.shields.io/badge/Parche-PPF%203.0-orange?style=for-the-badge&logo=databricks&logoColor=white)
+![Estado](https://img.shields.io/badge/Estado-Publicada-brightgreen?style=for-the-badge&logo=checkmarx&logoColor=white)
+![Licencia](https://img.shields.io/badge/Licencia-MIT-yellow?style=for-the-badge&logo=open-source-initiative&logoColor=white)
+
+![ISO](https://img.shields.io/badge/ISO%20final-eda0dda9-8957e5?style=for-the-badge&logo=archive&logoColor=white)
+![PPF](https://img.shields.io/badge/PPF-33.843%20entradas-2ea043?style=for-the-badge&logo=gitdiff&logoColor=white)
+![Verificado](https://img.shields.io/badge/PPF%20check-MATCH-brightgreen?style=for-the-badge&logo=checkmarx&logoColor=white)
+![IA](https://img.shields.io/badge/IA-DeepSeek%20V4.1%20Flash-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+*Traducción completa al inglés de **World Soccer Winning Eleven 6 Final Evolution** (Nintendo GameCube).*
+*Parche PPF acumulativo, verificado byte a byte contra la ISO japonesa original.*
+
+> 🎮 **Juego:** World Soccer Winning Eleven 6 Final Evolution (`GW6JEM`)
+> 📦 **Formato:** PPF 3.0 sobre ISO japonesa limpia
+> ✅ **Estado:** **v1.0 publicada**
+
+---
+
+## 📑 Índice
+
+1. [Descripción](#-descripción)
+2. [Características](#-características)
+3. [Capturas](#-capturas)
+4. [Cómo aplicar el parche](#-cómo-aplicar-el-parche)
+5. [Verificación](#-verificación)
+6. [Limitaciones conocidas](#-limitaciones-conocidas)
+7. [Créditos](#-créditos)
+8. [Asistencia de IA](#-asistencia-de-ia)
+9. [Changelog y licencia](#-changelog-y-licencia)
+
+---
+
+## 📖 Descripción
+
+Este proyecto continúa la **base inglesa 0.3 de ADONF** para la versión de
+GameCube y la lleva hasta una traducción completa, usando la **versión de PS2 de
+Pino** como referencia para nombres de clubes, jugadores y plantillas.
+
+El resultado es un **parche PPF acumulativo** que se aplica sobre una ISO
+japonesa limpia y deja el juego íntegramente en inglés, incluyendo textos,
+nombres, comentarios, pantallas de arranque y errores del ejecutable.
+
+---
+
+## ✨ Características
+
+| Área | Estado |
+| :--- | :--- |
+| Menús, modos, opciones, ayudas y confirmaciones | ✅ Traducidos |
+| Liga, copa, Master League, temporada, traspasos y contratos | ✅ Traducidos |
+| Selección de equipo, formación, tácticas, HUD, resultados y repeticiones | ✅ Traducidos |
+| Nombres de jugadores (2.197), clubes, selecciones y kit names | ✅ Traducidos |
+| COMM NAME (3.927 entradas) + mapa jugador→entrada | ✅ Traducido |
+| Editor de NAME (Shift-JIS de ancho completo) | ✅ Corregido y verificado |
+| Bug original de Konami: color titular/suplente | ✅ Corregido |
+| Crédito `2026 TRANSLATED BY @migueljerico` en el título | ✅ Añadido |
+| Pantallas de arranque y error del DOL | ✅ Traducidas |
+
+---
+
+## 📸 Capturas
+
+| Pantalla de título | Crédito |
+| :---: | :---: |
+| ![Título](docs/title.png) | ![Crédito](docs/credit.png) |
+
+---
+
+## 🛠️ Cómo aplicar el parche
+
+1. Parte de una **ISO japonesa limpia** de *Winning Eleven 6 Final Evolution*
+   (GameCube, `GW6JEM`).
+   - MD5 de referencia: `db339f4d36b698e0c18de99a91c0c165`
+2. Aplica **`WinningEleven6FE_GCN_english_v1.0.ppf`** con
+   [ppf-o-matic3](https://www.romhacking.net/utilities/354/) o cualquier
+   herramienta PPF 3.0.
+3. Comprueba el MD5 de la ISO resultante (ver [Verificación](#-verificación)).
+4. Prueba en **Dolphin** o en hardware original.
+
+> ⚠️ No apliques el parche sobre una ISO ya parcheada. Es **acumulativo** e
+> incluye la base de ADONF 0.3. Parte siempre del ISO japonés limpio.
+
+---
+
+## ✅ Verificación
+
+| Elemento | Valor |
+| :--- | :--- |
+| ISO japonesa limpia (MD5) | `db339f4d36b698e0c18de99a91c0c165` |
+| **ISO resultante (MD5)** | **`eda0dda9fa1a41e010cfe7613b0c28a1`** |
+| **Parche PPF (MD5)** | **`222a26eb42c7dd2693bf93e1bfdb7aa1`** |
+| Entradas del PPF | 33.843 |
+| Comprobación `check` | **MATCH** (reproduce la ISO byte a byte) |
+
+---
+
+## ⚠️ Limitaciones conocidas
+
+- **Stats avanzadas (23 de 25):** la tabla de habilidades está localizada y
+  seis campos son editables (altura, edad, pie, tiro especial, OFFENCE y
+  DEFENCE), pero el código que aplica el resto **no se ha localizado**. Queda
+  pendiente para una build posterior a 1.0.
+- **Team History:** los valores de las tarjetas amarilla/roja quedan 6-8 px
+  desplazados respecto a sus iconos. Es un **defecto del diseño original** de
+  Konami; corregirlo exige localizar el builder de celdas o tocar la textura.
+- **Índice ABC de COMM NAME:** no implementado. La rejilla sigue siendo kana;
+  una versión alfabética requiere código nuevo.
+- **Fiorentina:** conserva los **alias originales** (Jakob, Monro, Skriabin…)
+  porque sus stats, nacionalidad y audio siguen siendo los del alias.
+
+---
+
+## 👏 Créditos
+
+- **ADONF** — autor de la base inglesa 0.3 para GameCube. Este proyecto es una
+  continuación de su trabajo.
+- **Pino** — versión de referencia de PS2 para nombres y plantillas.
+- **JSR**, **Lorenzolamas** y el equipo **EXPERiENCE** — acreditados por ADONF.
+- **@migueljerico** — continuación de la traducción, corrección de nombres,
+  textos de interfaz e investigación de glifos y texturas.
+- **Konami** — juego original.
+
+---
+
+## 🤖 Asistencia de IA
+
+Traducción realizada en varias fases con distintos modelos:
+
+| Fase | Modelo | Aportación |
+| :--- | :--- | :--- |
+| 1 | GLM Flash 5.3 | Primera pasada de menús e interfaz |
+| 2 | Deepseek 4.1 Flash | Menús, entrenamiento, tarjeta de memoria y QA |
+| 3 | GPT-6 Luna | Formatos de textura, CMPR/TEX y mapeo de recursos |
+| 4 | MiMo-V2.6-Pro | Contenedores AFS, 1.566 texturas TEX y arranque |
+| 5 | LongCat 2.5 | Desensamblado PowerPC, tablas de fuentes |
+| 6 | **DeepSeek V4.1 Flash 1017** | COMM NAME, transliteración, nombres reales, rejilla, alineación de texturas, tablas de clubes y créditos |
+
+---
+
+## 📄 Changelog y licencia
+
+- Historial completo: **[CHANGELOG.md](CHANGELOG.md)**
+- Licencia: **MIT** (ver [LICENSE](LICENSE)). El juego original y sus recursos
+  pertenecen a **Konami**; este repositorio solo distribuye el parche de
+  traducción.

@@ -69,6 +69,14 @@ nombres, comentarios, pantallas de arranque y errores del ejecutable.
 | :---: | :---: |
 | ![Título](docs/title.png) | ![Crédito](docs/credit.png) |
 
+| MODIFY PL. — Italia (stats en inglés) | MODIFY PL. — Corea |
+| :---: | :---: |
+| ![Italia](docs/modify_italy.png) | ![Corea](docs/modify_korea.png) |
+
+| Editor de nombres (teclado ABC) | Error de lectura del disco |
+| :---: | :---: |
+| ![Editor](docs/name_editor.png) | ![Error](docs/disc_error.png) |
+
 ---
 
 ## 🛠️ Cómo aplicar el parche

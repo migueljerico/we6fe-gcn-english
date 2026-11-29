@@ -45,6 +45,11 @@ El resultado es un **parche PPF acumulativo** que se aplica sobre una ISO
 japonesa limpia y deja el juego íntegramente en inglés, incluyendo textos,
 nombres, comentarios, pantallas de arranque y errores del ejecutable.
 
+> 🎮 **Un hobby personal.** Me gustan los juegos retro y disfruto aplicando IA y
+> Python a algo que conozco desde siempre. Este es el primer proyecto de una
+> línea de **traducciones de videojuegos** que iré publicando, combinando
+> ingeniería inversa, automatización y modelos de lenguaje.
+
 ---
 
 ## ✨ Características
@@ -60,6 +65,34 @@ nombres, comentarios, pantallas de arranque y errores del ejecutable.
 | Bug original de Konami: color titular/suplente | ✅ Corregido |
 | Crédito `2026 TRANSLATED BY @migueljerico` en el título | ✅ Añadido |
 | Pantallas de arranque y error del DOL | ✅ Traducidas |
+
+---
+
+## 🔬 Cómo se hizo
+
+El parche no se ha hecho con editores gráficos, sino con **programación en
+Python** y análisis binario del juego:
+
+| Técnica | Uso |
+| :--- | :--- |
+| **Python + NumPy + Pillow** | Lectura/escritura de la ISO, decodificación de texturas CI4/CI8/CMPR, *swizzling* de tiles GX, cuantización de paletas y comparación de imágenes (IoU, error medio, PSNR). |
+| **zlib / struct** | Descompresión de los contenedores TEX (AFS/FST), recompresión de los streams modificados y parseo de cabeceras. |
+| **AFS / FST** | Parseo de la tabla de entradas (little-endian), extracción de los REL y localización de tablas de texto, nombres y texturas. |
+| **Capstone** | Desensamblado PowerPC del `main.dol` y de los 12 REL, con las tablas de relocalización resueltas. |
+| **Dolphin savestates** | Descompresión LZ4 en Python puro y lectura de RAM para verificar direcciones, objetos de texto y registros de jugador. |
+| **PPF** | Generación y verificación byte a byte del parche contra la ISO japonesa limpia (`check: MATCH`). |
+| **Experimentos diferenciales** | Cambios controlados en el juego y *diff* del option file (`.gci`) para localizar campos: altura, edad, pie, OFFENCE, DEFENCE y el mapa del COMM NAME. |
+
+Los **KIT NAME** usan espacios en lugar de guiones: el juego no dibuja en la camiseta los nombres que contienen -.
+
+También se ha trabajado la **codificación de texto**: conversión a Shift-JIS de
+ancho completo para el editor de nombres, transliteración katakana→romaji,
+mapa jugador→entrada del pool de comentarios (con el desfase −23 de la tabla de
+sonidos) y respeto estricto del tamaño alineado de cada hueco.
+
+Todo el código de apoyo (parseo, decodificación, parcheo y verificación) está
+en Python y se ha ejecutado contra la ISO real, comprobando en cada paso que el
+*diff* quedaba confinado a las zonas previstas.
 
 ---
 

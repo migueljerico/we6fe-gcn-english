@@ -18,6 +18,8 @@
 > 🎮 **Juego:** World Soccer Winning Eleven 6 Final Evolution (`GW6JEM`)
 > 📦 **Formato:** PPF 3.0 sobre ISO japonesa limpia
 > ✅ **Estado:** **v1.0 publicada**
+>
+> 📰 **Publicado en:** [ROMhacking.net](https://www.romhacking.net/translations/8247/) · [RetroGameTalk](https://retrogametalk.com/threads/gamecube-world-soccer-winning-eleven-6-final-evolution-english-1-0.78265/)
 
 ---
 

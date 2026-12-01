@@ -2,6 +2,11 @@
 
 ## 1.0 (unreleased - glyph pass pending)
 
+### 2026-12-01 - Fiorentina commentary names
+- Restored the original game behaviour for the aliased Fiorentina players:
+  their commentary-name field is empty, exactly as in the Japanese original.
+  The real players keep their own commentary names.
+
 ### 2026-11-29 — qa152 (Fiorentina aliases + stats difficulty documented)
 - **Fiorentina (1839-1861):** reverted to Konami's original aliases in both
   roster copies, full-width Shift-JIS. Their stats, nationality and audio are

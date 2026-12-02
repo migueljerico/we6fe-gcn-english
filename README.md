@@ -142,6 +142,10 @@ siempre desde la textura del ISO actual, conservando paletas, índices y el
 | :---: | :---: |
 | ![Formación JP](docs/textures_formation_jp.png) | ![Formación EN](docs/textures_formation_en.png) |
 
+**INSERT PL / ALL STARS** (captura en juego, página 2/4: etiquetas y listas):
+
+![ALL STARS 2/4](docs/allstars_2-4.png)
+
 
 ---
 

@@ -29,12 +29,13 @@
 2. [Características](#-características)
 3. [Cómo se hizo](#-cómo-se-hizo)
 4. [Capturas](#-capturas)
-5. [Cómo aplicar el parche](#-cómo-aplicar-el-parche)
-6. [Verificación](#-verificación)
-7. [Limitaciones conocidas](#-limitaciones-conocidas)
-8. [Créditos](#-créditos)
-9. [Asistencia de IA](#-asistencia-de-ia)
-10. [Changelog y licencia](#-changelog-y-licencia)
+5. [Texturas modificadas](#-texturas-modificadas)
+6. [Cómo aplicar el parche](#-cómo-aplicar-el-parche)
+7. [Verificación](#-verificación)
+8. [Limitaciones conocidas](#-limitaciones-conocidas)
+9. [Créditos](#-créditos)
+10. [Asistencia de IA](#-asistencia-de-ia)
+11. [Changelog y licencia](#-changelog-y-licencia)
 
 ---
 
@@ -112,6 +113,38 @@ en Python y se ha ejecutado contra la ISO real, comprobando en cada paso que el
 | Editor de nombres (teclado ABC) | Error de lectura del disco |
 | :---: | :---: |
 | ![Editor](docs/name_editor.png) | ![Error](docs/disc_error.png) |
+
+---
+
+---
+
+## 🎨 Texturas modificadas
+
+Además del texto, buena parte del trabajo fue sobre **texturas horneadas** del
+juego (atlas CI4/CI8/CMPR): etiquetas de formación, cabeceras de estadísticas,
+hojas de táctica, paneles de edición y pantallas del ejecutable. Se trabajó
+siempre desde la textura del ISO actual, conservando paletas, índices y el
+*swizzling* de tiles GX.
+
+**Hojas de táctica** (japonés → inglés):
+
+| Antes (JP) | Después (EN) |
+| :---: | :---: |
+| ![Tácticas JP](docs/textures_tactics_jp.png) | ![Tácticas EN](docs/textures_tactics_en.png) |
+
+**Etiquetas de estadísticas** (izquierda japonés, derecha inglés):
+
+![Stats](docs/textures_stats.png)
+
+**Atlas de formación** (etiquetas SUBS LEFT / THROWER / FOREIGN y chapas de posición):
+
+| Antes (JP) | Después (EN) |
+| :---: | :---: |
+| ![Formación JP](docs/textures_formation_jp.png) | ![Formación EN](docs/textures_formation_en.png) |
+
+**INSERT PL / ALL STARS** (cuatro páginas: letras, etiquetas y paletas):
+
+![INSERT](docs/textures_insert.png)
 
 ---
 

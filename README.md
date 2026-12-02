@@ -132,7 +132,7 @@ siempre desde la textura del ISO actual, conservando paletas, índices y el
 | :---: | :---: |
 | ![Tácticas JP](docs/textures_tactics_jp.png) | ![Tácticas EN](docs/textures_tactics_en.png) |
 
-**Etiquetas de estadísticas** (izquierda japonés, derecha inglés):
+**Etiquetas de estadísticas** (arriba japonés, abajo inglés):
 
 ![Stats](docs/textures_stats.png)
 

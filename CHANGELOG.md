@@ -2,6 +2,20 @@
 
 ## 1.0 (unreleased - glyph pass pending)
 
+### 2026-12-13 — qa154 (select prompt + memory card strings)
+- Translated the last Japanese strings found in `select.rel` and
+  `memorycard.rel`, in both the AFS and FST copies:
+  - `選択する` + A-button icon -> `SELECT` + icon (the select prompt).
+  - `マスターリーグデータ１/２/…` -> `MASTER LEAGUE DATA 1/2/… WILL BE LOADED
+    FROM MEMORY CARD SLOT A/B`.
+  - `メモリーカードを確認してください` -> `CHECK THE MEMORY CARD`.
+- Slot-aligned (10 ranges, no size changes). Included for completeness; their
+  on-screen display has not been verified.
+- ISO: `game.en.qa154_2026-12-13.iso`
+  (`c2c99b359372b977b46d8d965aa292ea`), PPF
+  `WinningEleven6FE_GCN_english_v1.0_qa154_2026-12-13.ppf`
+  (`7df79560eb760592cd3fd535a755ae90`, 33,841 entries, `MATCH`).
+
 ### 2026-12-01 - Fiorentina commentary names
 - Restored the original game behaviour for the aliased Fiorentina players:
   their commentary-name field is empty, exactly as in the Japanese original.

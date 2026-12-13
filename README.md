@@ -170,9 +170,9 @@ siempre desde la textura del ISO actual, conservando paletas, índices y el
 | Elemento | Valor |
 | :--- | :--- |
 | ISO japonesa limpia (MD5) | `db339f4d36b698e0c18de99a91c0c165` |
-| **ISO resultante (MD5)** | **`c074dc1306825c1dbdd83c012745fb3e`** |
-| **Parche PPF (MD5)** | **`18a5c6f2021636ceb95f34e57cf81e66`** |
-| Entradas del PPF | 33.831 |
+| **ISO resultante (MD5)** | **`c2c99b359372b977b46d8d965aa292ea`** |
+| **Parche PPF (MD5)** | **`7df79560eb760592cd3fd535a755ae90`** |
+| Entradas del PPF | 33.841 |
 | Comprobación `check` | **MATCH** (reproduce la ISO byte a byte) |
 
 ---

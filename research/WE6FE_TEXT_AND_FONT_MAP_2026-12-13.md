@@ -78,7 +78,8 @@ and training options; not all of them are the in-match pause menu.
 - Each page: table of `count` entries × 16 B at its offset:
   `+0x00` u16 BE Shift-JIS code, `+0x02..+0x0B` metrics,
   `+0x0C` u32 BE offset of the glyph stream.
-- Glyphs from `0x21E0`: each one a zlib stream, **8bpp 20×20 = 400 B**.
+- Glyphs from `0x21E0`: each one a zlib stream, **8bpp, width × height bytes**
+  (400 B for a full 20×20 glyph; width/height come from the glyph entry).
 - Compressed glyphs use 108,909 B; ~5 KB free in the 122,592 B budget.
 
 Page slots (count, offset):
@@ -96,15 +97,22 @@ Page slots (count, offset):
 
 ## 3. Bigger fonts with the same 20×20 cell
 
-| AFS | Name | Glyphs | Format | Raw size |
+| AFS | Name | Glyphs | Cell | Raw size |
 |---|---|---|---|---|
-| 16213 | `ac_m` | **2331** | 20×20 4bpp (200 B/glyph) | 587,968 |
-| 16227 | `se_i` | **3294** | 20×20 1bpp (60 B/glyph) | 484,640 |
+| 16213 | `ac_m` | **2331** | 20×20 8bpp | 587,968 |
+| 16227 | `se_i` | **3294** | 20×20 8bpp | 484,640 |
 | 16231 | `wk_s` | 1079 | 16×16 | 207,296 |
 | 16232 | `ws_m` | 940 | 14×12 | 117,440 |
 
-The menu font is 8bpp; `ac_m` is 4bpp and `se_i` is 1bpp (lower quality).
-`ac_m` is a 4× bigger donor with the same 20×20 cell.
+**Correction (2026-12-15):** all these fonts are **8bpp**, not 4bpp/1bpp.
+Each glyph stream decompresses to **width × height bytes** (1 byte per
+pixel), with the width taken from the glyph entry itself (fields at +4/+6,
+height at +5/+7). Examples: menu `Ａ` 12×20 = 240 B, `対` 20×20 = 400 B;
+`ac_m` `Ａ` 10×20 = 200 B, `対` 20×20 = 400 B. The earlier "200 B = 4bpp"
+reading was wrong: it was a narrower glyph.
+
+`ac_m` covers 521 of the 531 codes of the menu font (missing 0x8161, 0x89AA,
+0x89E0, 0x8BEE, 0x8DE3, 0x8EAD, 0x9090, 0x94D6, 0x9679, 0xE056).
 
 The font count is the **u16 BE at `+0x00`**, not a byte (this was a source of
 confusion).
@@ -122,9 +130,9 @@ At `main.rel` rel `0x1332A8` (AFS `0x19A31308`, FST `0x1BE663CC`) there is a
 The 9th (`0x3F69` = 16233, the menu font) is at `0x1332C8`
 (AFS `0x19A31328`, FST `0x1BE663EC`).
 
-**Test:** change `0x3F69` to `0x3F55` (16213 `ac_m`) in both copies. If the
-menu loads `ac_m`, you get 2331 slots instead of 531. If it breaks, the
-renderer expects 8bpp and the swap must be done with a 4bpp→8bpp conversion.
+**Test (done 2026-12-13 by wolfmanonly):** change `0x3F69` to `0x3F55` (16213
+`ac_m`) in both copies. Result: no crash, but the menu shows no letters. The
+font is 8bpp (no conversion needed), so the cause is still open.
 
 **Flexibility test:** swap two glyph offsets in the 16233 table (e.g. 対 and
 戦). If the menu swaps them, the loader uses the table offsets and moving
